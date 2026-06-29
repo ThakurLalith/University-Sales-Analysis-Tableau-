@@ -1,3 +1,3 @@
 # University-Sales-Analysis-Tableau-
 
-link : https://docs.google.com/spreadsheets/d/1-QV_IMwLb-R3wZy1rAid5ccDGJ1UXjZQClnwJZ65hX8/edit?gid=1952619737#gid=1952619737
+Gsheets Dashboard link : https://docs.google.com/spreadsheets/d/1zdLcFTK3tMIGU2DNl0OD1fXSNpuLxn0yKI0Vt3KIoXQ/edit?gid=1348032189#gid=1348032189
